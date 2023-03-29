@@ -1,27 +1,37 @@
-SanrioNote is a virtual note-taking platform where users can create notes, and notebooks, make to-do tasks, and put tags on their notes/notebooks. 
+# User Stories
 
-# New account creation, log in, log out, and guest/demo login
-- Users can sign up, log in, and log out.
-- Users can use a demo log in to try the site.
-- Users can't use certain features without logging in (like creating notes and notebooks).
+# Sign Up
+- As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
+
+When I'm on the ` /signup` page:
+- I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
+- I would like the website to log me in upon successful completion of the sign-up form.
+  - So that I can seamlessly access the site's functionality
+- When I enter invalid data on the sign-up form:
+  - I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+    - So that I can try again without needing to refill forms I entered valid data into.
+
+# Log In
+
+As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
+When I'm on the ` /login` page:
+- I would like to be able to enter my email and password on a clearly laid out form.
+- I would like the website to log me in upon successful completion of the log-in form.
+  - So that I can seamlessly access the site's functionality
+- When I enter invalid data on the log-up form:
+  - I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+    - So that I can try again without needing to refill forms I entered valid data into.
+
+# Demo User
+- As an unregistered and unauthorized user, I would like an easy-to-find and clear button on the `/login` page to allow me to visit the site as a guest without signing up or logging in.
+- When I'm on the `/login` page:
+  - I can click on a Demo User button to log in and allow me access as a normal user.
+    - So that I can test the site's features and functionality without needing to stop and enter credentials.
 
 # Notes
-- Logged-in users can create notes.
-- Logged-in users can edit notes.
-- Logged-in users can delete notes.
-- Logged-in users can see all their created notes.
+## Creating, Deleting, Updating, and Reading Notes
+- As a logged-in user, I want to be able to create, delete, update, and get all my notes. I also want to be able to add my notes to my notebooks or keep them as a note on their own. 
 
 # Notebooks
-- Logged-in users can create notebooks.
-- Logged-in users can edit notebooks.
-- Logged-in users can delete notebooks.
-- Logged-in users can see all their created notebooks.
-- Logged-in users can add photos to their notebooks. 
-
-# To-do Tasks
- - Coming Soon
-
-# Tags
-- Coming soon
-
-
+## Creating, Deleting, Updating, and Reading Notebooks
+- As a logged-in user, I want to be able to create, delete, update, and get all my notebooks. I want to be able to see the notes inside my notebooks because it's accessible to me. 
