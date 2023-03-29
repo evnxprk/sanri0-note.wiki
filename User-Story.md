@@ -30,8 +30,8 @@ When I'm on the ` /login` page:
 
 # Notes
 ## Creating, Deleting, Updating, and Reading Notes
-- As a logged-in user, I want to be able to create, delete, update, and get all my notes. I also want to be able to add my notes to my notebooks or keep them as a note on their own. 
+- As a logged-in user, I want to be able to create, delete, update, and get all my notes. 
 
 # Notebooks
 ## Creating, Deleting, Updating, and Reading Notebooks
-- As a logged-in user, I want to be able to create, delete, update, and get all my notebooks. I want to be able to see the notes inside my notebooks because it's accessible to me. 
+- As a logged-in user, I want to be able to create, delete, update, and get all my notebooks. 
